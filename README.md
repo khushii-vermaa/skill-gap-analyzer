@@ -1,36 +1,70 @@
-# Skill-Gap Analyzer for Placement Readiness
+# 🎓 Skill-Gap Analyzer for Placement Readiness
 
-A full-stack academic project that helps students identify skill gaps and prepare for job placements.
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://skill-gap-analyzer-opal.vercel.app)
+[![Backend API](https://img.shields.io/badge/API-Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)](https://skill-gap-analyzer-uee7.onrender.com/api/skills)
+[![Database](https://img.shields.io/badge/Database-TiDB%20Cloud-0052CC?style=for-the-badge&logo=mysql&logoColor=white)](https://tidbcloud.com)
 
-## Technology Stack
-
-| Layer | Technology |
-|-------|-----------|
-| Frontend | React 18 + Vite + Tailwind CSS + React Router DOM + Axios + Recharts |
-| Backend | Java 21 + Spring Boot 3.2.5 + Spring Data JPA + Hibernate |
-| Database | MySQL 8.0 |
-| Security | BCrypt password hashing |
-
-## Demo Credentials
-
-| Role | Email | Password |
-|------|-------|----------|
-| Admin | `admin@skillgap.edu` | `Admin@123` |
-| Student | `aarav@student.edu` | `Student@123` |
-| Student | `priya@student.edu` | `Student@123` |
-| Student | `ravi@student.edu` | `Student@123` |
+A full-stack, production-ready web application designed for engineering colleges to help students identify their skill gaps against industry benchmarks, track learning progress, and prepare for placement interviews.
 
 ---
 
-## Project Structure
+## 🌐 Live Deployment Links
+
+- **Frontend Web App:** [https://skill-gap-analyzer-opal.vercel.app](https://skill-gap-analyzer-opal.vercel.app)
+- **Backend API (Spring Boot):** [https://skill-gap-analyzer-uee7.onrender.com](https://skill-gap-analyzer-uee7.onrender.com)
+- **Database Engine:** Managed TiDB Serverless (MySQL 8.0 Compatible)
+
+---
+
+## 🚀 Key Features
+
+- **Automated Weighted Skill-Gap Calculation:** Computes readiness score (`0–100%`) using weighted proficiency matching formulas.
+- **Role-Based Portals:**
+  - **Student Portal:** Self-assess skills, explore 10+ industry job roles, view personalized radar charts, generate step-by-step learning roadmaps, and track readiness milestones.
+  - **Admin & Placement Officer Portal:** Institution-wide telemetry, student directory, skill and role management, and readiness analytics.
+- **Dynamic Cyber Dark & Crisp Light Modes:** 1-click theme switching with high-contrast daylight text and GitHub/LeetCode dark aesthetics.
+- **Zero-Config Cloud Auto-Seeding:** Automatically seeds skills, categories, and test accounts on first cloud boot.
+
+---
+
+## 🔑 Demo Credentials
+
+| Role | Email | Password | Access Level |
+|:-----|:------|:---------|:-------------|
+| **Admin** | `admin@skillgap.edu` | `Admin@123` | Full administrative control & analytics |
+| **Student** | `aarav@student.edu` | `Student@123` | Student dashboard & roadmap |
+| **Student** | `lesgoyash@gmail.com` | `Student@123` | Student dashboard & roadmap |
+| **Student** | `kverma_be24@student.edu` | `Student@123` | Student dashboard & roadmap |
+
+---
+
+## 🛠️ Technology Stack
+
+| Layer | Technology |
+|:------|:-----------|
+| **Frontend** | React 18, Vite, Tailwind CSS, Lucide Icons, Recharts, React Router DOM, Axios |
+| **Backend** | Java 21, Spring Boot 3.2.5, Spring Data JPA, Hibernate ORM, BCrypt Security |
+| **Database** | MySQL 8.0 / TiDB Cloud Serverless |
+| **Hosting & CI/CD** | Vercel (Frontend), Render (Containerized Backend via Docker), GitHub Actions |
+
+---
+
+## 📁 Project Structure
 
 ```
 skill-gap-analyzer/
-├── frontend/           # React + Vite frontend
-├── backend/            # Java Spring Boot backend
-├── database/           # SQL scripts
-│   ├── schema.sql      # Database schema (auto-created by Hibernate)
-│   └── sample-data.sql # Seed data for demo
+├── frontend/               # React + Vite client SPA
+│   ├── src/
+│   │   ├── components/     # UI widgets, layout, navigation, and badges
+│   │   ├── context/        # Auth and Light/Dark Theme providers
+│   │   ├── pages/          # Student and Admin dashboard views
+│   │   └── services/       # Axios API client integrations
+│   └── vercel.json         # SPA routing rewrites for Vercel
+├── backend/                # Java Spring Boot REST API
+│   ├── src/main/java/      # Entities, Controllers, Services, DTOs, and Config
+│   ├── Dockerfile          # Multi-stage production container build
+│   └── pom.xml             # Maven dependencies
+├── database/               # SQL seed datasets and migration scripts
 └── README.md
 ```
 
